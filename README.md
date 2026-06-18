@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Arijit Sinha 👋
 
-<!--
-**sinharijit/sinharijit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Mathematics & Computing at NIT Durgapur
 
-Here are some ideas to get you started:
+💻 Interested in:
+- Data Structures & Algorithms
+- Artificial Intelligence
+- Machine Learning
+- Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently Learning:
+- DSA
+- DBMS
+- Operating Systems
+- Computer Networks
+
+📚 Goals:
+- Software Engineering Internships
+- AI/ML Projects
+- Competitive Programming
+- Open Source Contributions
+
+📫 Connect with me:
+- GitHub: https://github.com/sinharijit
